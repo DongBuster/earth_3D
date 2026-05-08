@@ -1,46 +1,37 @@
 {
-  "name": "cmc",
+  "name": "nano-earth-vietnam",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc -b && vite build",
-    "lint": "eslint .",
-    "preview": "vite preview"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint ."
   },
   "dependencies": {
-    "@ant-design/cssinjs": "^2.1.0",
-    "@tailwindcss/vite": "^4.1.18",
-    "@tanstack/react-query": "^5.90.12",
-    "@tanstack/react-query-devtools": "^5.91.3",
-    "antd": "^6.1.0",
-    "axios": "^1.13.2",
-    "crypto-js": "^4.2.0",
-    "i18next": "^25.8.13",
-    "i18next-browser-languagedetector": "^8.2.1",
+    "framer-motion": "^12.23.24",
+    "lucide-react": "^0.555.0",
+    "next": "^15.5.6",
     "react": "^19.2.0",
-    "react-dom": "^19.2.0",
-    "react-i18next": "^16.5.4",
-    "react-icons": "^5.5.0",
-    "react-router-dom": "^7.10.1",
-    "sass": "^1.98.0",
-    "styled-components": "^6.3.12",
-    "tailwindcss": "^4.1.18"
+    "react-dom": "^19.2.0"
   },
   "devDependencies": {
+    "@eslint/eslintrc": "^3.3.3",
     "@eslint/js": "^9.39.1",
-    "@types/crypto-js": "^4.2.2",
     "@types/node": "^24.10.1",
     "@types/react": "^19.2.5",
     "@types/react-dom": "^19.2.3",
-    "@vitejs/plugin-react": "^5.1.1",
+    "autoprefixer": "^10.4.22",
     "eslint": "^9.39.1",
-    "eslint-plugin-react-hooks": "^7.0.1",
-    "eslint-plugin-react-refresh": "^0.4.24",
-    "globals": "^16.5.0",
+    "eslint-config-next": "^15.5.16",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "postcss": "^8.5.14",
+    "tailwindcss": "^3.4.17",
     "typescript": "~5.9.3",
-    "typescript-eslint": "^8.46.4",
-    "vite": "^7.2.4"
+    "typescript-eslint": "^8.46.4"
+  },
+  "overrides": {
+    "postcss": "$postcss"
   }
 }

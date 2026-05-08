@@ -10,6 +10,10 @@ lerna-debug.log*
 node_modules
 dist
 dist-ssr
+.next
+out
+.chrome-cdp-profile*
+.shot-*.png
 *.local
 
 # Editor directories and files
